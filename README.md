@@ -29,8 +29,10 @@
 
 ##  Skills
 
--  Frontend: Python AI, HTML, CSS, JavaScript , UX-UI
--  Backend: (Node.js / PHP / etc.)  
+-  Frontend: Python AI, HTML, CSS, JavaScript , Qulity Assurance
+-  Backend: (Node.js / PHP / etc.)
+-  Technical support Engineer , Hardware and Networking ,Troublshooting
+-  Digital Marking and UX-UI
 -  Database: MySQL / MongoDB  
 -  Tools: Git, VS Code  
 
